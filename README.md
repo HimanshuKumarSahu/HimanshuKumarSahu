@@ -59,12 +59,3 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=HimanshuKumarSahu&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=HimanshuKumarSahu&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
